@@ -183,7 +183,7 @@ window.NPC_DATA = [
     "id": "co-hang",
     "name": "Cô Hằng",
     "area": "Đồng lúa · trường",
-    "location": "Trường Thành Phước",
+    "location": "Trường TP",
     "role": "Giáo viên",
     "desc": "Nhắc học sinh giữ trật tự và đi sát lề.",
     "image": "assets/npcs/co-hang.webp"
@@ -192,7 +192,7 @@ window.NPC_DATA = [
     "id": "lan-anh",
     "name": "Lan Anh",
     "area": "Đồng lúa · trường",
-    "location": "Trường Thành Phước",
+    "location": "Trường TP",
     "role": "Học sinh",
     "desc": "Chạy chơi quanh trường cùng Phát.",
     "image": "assets/npcs/lan-anh.webp"
@@ -201,7 +201,7 @@ window.NPC_DATA = [
     "id": "phat",
     "name": "Thằng Phát",
     "area": "Đồng lúa · trường",
-    "location": "Trường Thành Phước",
+    "location": "Trường TP",
     "role": "Học sinh",
     "desc": "Thích trò chuyện về Free Fire, nhắc tới tiếng trống lạ ban đêm.",
     "image": "assets/npcs/phat.webp"
@@ -210,7 +210,7 @@ window.NPC_DATA = [
     "id": "di-tam",
     "name": "Dì Tám",
     "area": "Đồng lúa · trường",
-    "location": "Trường Thành Phước",
+    "location": "Trường TP",
     "role": "Người dân",
     "desc": "Đợi đón cháu gần cổng trường.",
     "image": "assets/npcs/di-bay.webp"
@@ -219,7 +219,7 @@ window.NPC_DATA = [
     "id": "toan-ba-khi",
     "name": "Toàn Bá Khí",
     "area": "Đồng lúa · trường",
-    "location": "Xóm 2, đồng lúa, khu trường Thành Phước",
+    "location": "Xóm 2, đồng lúa, khu trường TP",
     "role": "Shipper",
     "desc": "Chạy xe máy xanh, hỏi về bà kẹ Hachikusama.",
     "image": "assets/npcs/toan-ba-khi.webp"
