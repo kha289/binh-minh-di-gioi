@@ -15,10 +15,11 @@ footer{display:flex;justify-content:space-between;gap:25px;align-items:center;ma
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 
-/* Local Vietnamese extension of Bebas Neue, reserved for the title artwork. */
+/* Local title typography and NPC fallback glyphs. */
 @font-face{font-family:BMDisplayVN;src:url('assets/fonts/bm-display-vn.ttf') format('truetype');font-weight:400;font-display:swap}
-.hero h1{font:400 clamp(6.3rem,12vw,11.6rem)/.9 BMDisplayVN,DM,Arial,sans-serif;letter-spacing:.008em;color:#fff4d8;max-width:850px}
-.hero h1 span{font-size:.79em;letter-spacing:.095em;margin-top:12px}
+@font-face{font-family:FrauncesHero;src:url('assets/fonts/fraunces-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.hero h1{font:700 clamp(4.25rem,8.3vw,8.1rem)/1.03 FrauncesHero,DM,Georgia,serif;letter-spacing:-.012em;color:#fff4d8;max-width:850px}
+.hero h1 span{font-size:.82em;letter-spacing:0;margin-top:8px}
 .header nav{gap:clamp(12px,2.3vw,32px)}
 .npc-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid #51455b}
 .npc-top h3{font-size:19px;color:var(--gold)}
@@ -35,6 +36,6 @@ footer{display:flex;justify-content:space-between;gap:25px;align-items:center;ma
 .npc-silhouette{display:grid;place-items:center;color:var(--gold);font:400 3rem BMDisplayVN,DM,sans-serif;opacity:.65}
 .npc-detail-fallback{min-height:180px;display:grid;place-items:center;color:var(--gold);font:400 4rem BMDisplayVN,DM,sans-serif}
 .npc-detail .rank{letter-spacing:.01em}
-@media(max-width:940px){.hero h1{font-size:clamp(5.5rem,13vw,9.5rem)}.header nav{gap:11px}}
+@media(max-width:940px){.hero h1{font-size:clamp(4rem,9vw,6.6rem)}.header nav{gap:11px}}
 @media(min-width:641px) and (max-width:860px){.header nav{display:none;position:absolute;top:75px;left:0;right:0;background:#14111bf5;padding:16px;flex-direction:column;align-items:stretch;gap:0}.header nav.open{display:flex}.header nav a{padding:12px;font-size:14px;border-bottom:1px solid #413547}.menu-toggle{display:block;order:3}.nav-download{margin-left:auto}}
-@media(max-width:640px){.hero h1{font-size:clamp(4.1rem,18vw,6rem)}.hero h1 span{letter-spacing:.07em;margin-top:8px}.npc-controls .search input{width:100%}.npc-entry img,.npc-silhouette{height:117px}.npc-location select{flex:1;min-width:0}.npc-top h3{font-size:15px}.npc-top h3 span{margin-left:4px}.npc-entry .rank{font-size:9px;padding:3px 4px}.npc-more-actions{justify-content:end}.npc-detail-fallback{min-height:100px}}
+@media(max-width:640px){.hero h1{font-size:clamp(2.55rem,12vw,4.6rem)}.hero h1 span{letter-spacing:0;margin-top:6px}.npc-controls .search input{width:100%}.npc-entry img,.npc-silhouette{height:117px}.npc-location select{flex:1;min-width:0}.npc-top h3{font-size:15px}.npc-top h3 span{margin-left:4px}.npc-entry .rank{font-size:9px;padding:3px 4px}.npc-more-actions{justify-content:end}.npc-detail-fallback{min-height:100px}}
