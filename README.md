@@ -12,3 +12,9 @@ Tạo repository `binh-minh-di-gioi`, upload toàn bộ thư mục này vào roo
 4. Chỉnh release.js: version, label, size, file, download, folder, notes.
 5. Commit release.js lên GitHub. Website cập nhật sau khi Pages triển khai. Người chơi tải bộ cài mới và cài đè; không phải dùng bản vá dành cho developer.
 6. Nếu cơ chế hoặc chỉ số game đổi, cập nhật game-data.js và hình ảnh tương ứng. Các giá trị hiện tại là dữ liệu gốc 0.15.2, không phải chỉ số được tăng theo trận.
+
+### Danh bạ NPC
+- `npc-data.js`: hồ sơ theo dữ liệu game 0.15.2 (tên, khu vực, vai trò, ảnh, gợi ý).
+- `npc.js`: danh sách, lọc, tìm không dấu và xem chi tiết.
+- `assets/npcs/`: sprite từ game; các ảnh giống nhau dùng chung tệp.
+- `assets/fonts/bm-display-vn.ttf`: phiên bản Bebas Neue mở rộng tiếng Việt dành cho hero; kèm giấy phép OFL.

@@ -5,15 +5,15 @@
 <meta name="theme-color" content="#0e1015"><meta name="description" content="Khám phá Bình Minh – Dị Giới, game pixel nhập vai tâm linh miền Tây của Khabanana. Tải game Windows, xem bách quỷ, vũ khí và hướng dẫn.">
 <meta property="og:title" content="Bình Minh – Dị Giới | Khabanana"><meta property="og:description" content="Mỗi con đường quen thuộc đều có một bí mật khi trời tối."><meta property="og:image" content="assets/world/title.webp">
 <title>Bình Minh – Dị Giới | Khabanana</title>
-<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css">
-<script defer src="release.js"></script><script defer src="game-data.js"></script><script defer src="app.js"></script>
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css?v=npc1">
+<script defer src="release.js"></script><script defer src="game-data.js"></script><script defer src="app.js"></script><script defer src="npc-data.js?v=1"></script><script defer src="npc.js?v=1"></script>
 </head>
 <body>
 <a class="skip" href="#main">Đến nội dung</a>
 <header class="header" id="top">
  <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="44" height="44"><div><strong>KHABANANA</strong><span>BÌNH MINH · DỊ GIỚI</span></div></a>
  <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="nav">☰</button>
- <nav id="nav" aria-label="Điều hướng chính"><a href="#story">Cốt truyện</a><a href="#world">Thế giới</a><a href="#codex">Bách quỷ & Vũ khí</a><a href="#guide">Hướng dẫn</a></nav>
+ <nav id="nav" aria-label="Điều hướng chính"><a href="#story">Cốt truyện</a><a href="#world">Thế giới</a><a href="#codex">Bách quỷ & Vũ khí</a><a href="#npcs">Nhân vật NPC</a><a href="#guide">Hướng dẫn</a></nav>
  <a href="#download" class="nav-download">Tải game <span>↓</span></a>
 </header>
 <main id="main">
@@ -58,6 +58,19 @@
   <div class="collection-foot"><span id="results" aria-live="polite"></span><button id="more" class="btn outline">Xem thêm <span>↓</span></button></div>
  </div>
  <p class="small-note">Thông số lấy từ dữ liệu bản 0.15.2; sức mạnh thực tế của quái có thể tăng theo khu vực, thời gian và điều kiện trận đấu. Hồi chiêu có thể giảm nhờ trang bị.</p>
+</section>
+<section class="section npcs" id="npcs">
+ <div class="section-head"><div><p class="eyebrow">NGƯỜI DÂN &amp; NHÂN VẬT</p><h2>Những gương mặt Bình Minh.</h2></div><p>Khám phá các nhân vật có thể gặp trong game, nơi họ xuất hiện, công việc, nhiệm vụ và vai trò trong câu chuyện. Một số hồ sơ có thể tiết lộ tình tiết chương sau.</p></div>
+ <div class="codex-shell npc-shell">
+  <div class="npc-top"><h3>Danh bạ nhân vật <span id="npc-count"></span></h3><span class="npc-version">Bản 0.15.2</span></div>
+  <div class="controls npc-controls">
+   <label class="npc-location"><span>Khu vực</span><select id="npc-area" aria-label="Lọc khu vực NPC"><option value="all">Toàn bộ Bình Minh</option></select></label>
+   <label class="search"><span aria-hidden="true">⌕</span><input id="npc-search" type="search" placeholder="Tìm tên, nhiệm vụ, địa điểm..." aria-label="Tìm NPC"></label>
+  </div>
+  <div id="npc-collection" class="collection npc-collection" aria-label="Danh sách NPC"></div>
+  <div class="collection-foot"><span id="npc-results" aria-live="polite"></span><div class="npc-more-actions"><button id="npc-more" type="button" class="btn outline">Xem thêm ↓</button><button id="npc-all" type="button" class="btn outline">Xem tất cả</button></div></div>
+ </div>
+ <p class="small-note">Danh bạ lấy từ phiên bản game 0.15.2. Một số NPC sử dụng cùng sprite trong game; các nhân vật không có tên riêng được ghi theo vai trò. Thời điểm xuất hiện phụ thuộc vào tiến trình, ngày và giờ trong game. Động vật nền không có tên không được tính vào danh bạ.</p>
 </section>
 <section class="section guide" id="guide">
  <div class="section-head"><div><p class="eyebrow">HƯỚNG DẪN TÂN THỦ</p><h2>Chuẩn bị trước khi trời tối.</h2></div><p>Không cần cài Godot. Chỉ cần tải bộ cài và bắt đầu từ xóm nhà Kha.</p></div>
