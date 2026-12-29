@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e1015"><meta name="description" content="Khám phá Bình Minh – Dị Giới, game pixel nhập vai tâm linh miền Tây của Khabanana. Tải game Windows, xem bách quỷ, vũ khí và hướng dẫn.">
+<meta property="og:title" content="Bình Minh – Dị Giới | Khabanana"><meta property="og:description" content="Mỗi con đường quen thuộc đều có một bí mật khi trời tối."><meta property="og:image" content="assets/world/title.webp">
+<title>Bình Minh – Dị Giới | Khabanana</title>
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css">
+<script defer src="release.js"></script><script defer src="game-data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung</a>
+<header class="header" id="top">
+ <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="44" height="44"><div><strong>KHABANANA</strong><span>BÌNH MINH · DỊ GIỚI</span></div></a>
+ <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="nav">☰</button>
+ <nav id="nav" aria-label="Điều hướng chính"><a href="#story">Cốt truyện</a><a href="#world">Thế giới</a><a href="#codex">Bách quỷ & Vũ khí</a><a href="#guide">Hướng dẫn</a></nav>
+ <a href="#download" class="nav-download">Tải game <span>↓</span></a>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="hero-art"></div><div class="hero-shade"></div>
+ <div class="hero-content">
+  <div class="release-tag"><span class="live-dot"></span> BẢN PHÁT HÀNH <span data-version>0.15.2</span></div>
+  <h1 id="hero-title">BÌNH MINH <span>DỊ GIỚI</span></h1>
+  <p class="hero-copy">Khi hoàng hôn buông xuống, xóm nhỏ miền Tây không còn như bạn từng biết. Bốn người bạn, một lá thư bí ẩn và những thế lực từ một thế giới khác.</p>
+  <div class="hero-actions"><a class="btn primary download-link" href="#download">Tải game Windows <span>↓</span></a><a class="btn outline" href="#story">Khám phá dị giới <span>→</span></a></div>
+  <div class="meta"><span>Windows 64-bit</span><span data-size>198 MB</span><span>Chơi offline</span></div>
+ </div>
+ <div class="hero-caption"><span>01</span> &nbsp; BÌNH MINH, VĨNH LONG <i></i> ĐÊM DẦN XUỐNG</div>
+</section>
+<div class="stats"><div><strong>04</strong><span>Nhân vật chính</span></div><div><strong id="weapon-count">29</strong><span>Vũ khí</span></div><div><strong id="beast-count">31</strong><span>Hồ sơ yêu quái</span></div><div><strong>2D</strong><span>Pixel · RPG</span></div></div>
+
+<section class="section story" id="story">
+ <div class="section-head"><div><p class="eyebrow">CỐT TRUYỆN</p><h2>Miền quê quen thuộc.<br><em>Một thế giới chưa từng thấy.</em></h2></div><p>Khám phá một Bình Minh được hư cấu từ cảnh vật và văn hóa miền Tây. Ban ngày, sống cùng xóm nhỏ; khi đêm xuống, chiến đấu, truy tìm manh mối và khám phá những bí mật bị che giấu.</p></div>
+ <div class="story-picture"><img src="assets/world/cafe15.webp" alt="Bốn người bạn cùng uống cà phê trong quán miền Tây" loading="lazy"><div><h3>Không chỉ là săn quái.</h3><p>Gặp gỡ hàng xóm, câu cá, thu thập thức thần và cùng nhau khám phá.</p></div></div>
+ <div class="section-head party-head"><div><p class="eyebrow">NHÓM BẠN</p><h2>Bốn người. Một hành trình.</h2></div></div>
+ <div id="heroes" class="heroes"></div>
+</section>
+
+<section class="section world" id="world">
+ <div class="section-head"><div><p class="eyebrow">THẾ GIỚI</p><h2>Đi qua những miền ký ức.</h2></div><p>Từ những con kênh yên ả tới vùng đất tà khí. Mỗi nơi có một câu chuyện và một thử thách riêng.</p></div>
+ <div class="world-grid">
+ <article class="world-card world-wide"><img src="assets/world/binhminh132.webp" alt="Bản đồ pixel giả tưởng Bình Minh" loading="lazy"><div><h3>Bình Minh</h3><p>Xóm ven kênh, chợ, trường học và những ngả đường của thị xã.</p></div></article>
+ <article class="world-card"><img src="assets/world/garden.webp" alt="Vườn mít trong game" loading="lazy"><div><h3>Vườn mít</h3><p>Tưởng nhớ ông bà, gặp gỡ hộ vệ và tu luyện thức thần.</p></div></article>
+ <article class="world-card"><img src="assets/world/bridge.webp" alt="Bản đồ chân cầu CT trong game" loading="lazy"><div><h3>Chân cầu CT</h3><p>Ngôi chùa yên tĩnh đối lập với tà khí dưới chân cầu.</p></div></article>
+ <article class="world-card"><img src="assets/world/mills.webp" alt="Nhà máy pixel trong khu công nghiệp" loading="lazy"><div><h3>Khu công nghiệp BM</h3><p>Những nhà xưởng tối tăm và bí ẩn cuối hành trình.</p></div></article>
+ <article class="world-card"><img src="assets/world/hell.webp" alt="Cổng địa ngục trong game" loading="lazy"><div><h3>Cổng địa ngục</h3><p>Tám tầng thử thách, độ khó tăng dần qua mỗi tầng.</p></div></article>
+ <article class="world-card"><img src="assets/world/arena.webp" alt="Đấu trường thức thần trong vườn mít" loading="lazy"><div><h3>Đấu trường thức thần</h3><p>Tỷ thí giữa các thức thần đã sở hữu.</p></div></article>
+ </div>
+</section>
+
+<section class="section codex" id="codex">
+ <div class="section-head"><div><p class="eyebrow">BÁCH QUỶ MA DÂN GIAN KÝ</p><h2>Hiểu kẻ địch. Chọn vũ khí.</h2></div><p>Mở hồ sơ để tìm hiểu chỉ số gốc, nơi xuất hiện, kỹ năng và cách đối phó. Một số hồ sơ có thể tiết lộ nội dung về sau.</p></div>
+ <div class="codex-shell">
+  <div class="tabs" role="tablist" aria-label="Thư viện"><button role="tab" id="tab-beasts" aria-selected="true" aria-controls="collection" data-kind="beasts">Yêu quái <span>31</span></button><button role="tab" id="tab-weapons" aria-selected="false" aria-controls="collection" data-kind="weapons">Vũ khí <span>29</span></button></div>
+  <div class="controls"><div class="filters" id="filters" aria-label="Lọc danh sách"></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Tìm theo tên..." aria-label="Tìm hồ sơ"></label></div>
+  <div id="collection" class="collection" role="tabpanel" aria-labelledby="tab-beasts"></div>
+  <div class="collection-foot"><span id="results" aria-live="polite"></span><button id="more" class="btn outline">Xem thêm <span>↓</span></button></div>
+ </div>
+ <p class="small-note">Thông số lấy từ dữ liệu bản 0.15.2; sức mạnh thực tế của quái có thể tăng theo khu vực, thời gian và điều kiện trận đấu. Hồi chiêu có thể giảm nhờ trang bị.</p>
+</section>
+<section class="section guide" id="guide">
+ <div class="section-head"><div><p class="eyebrow">HƯỚNG DẪN TÂN THỦ</p><h2>Chuẩn bị trước khi trời tối.</h2></div><p>Không cần cài Godot. Chỉ cần tải bộ cài và bắt đầu từ xóm nhà Kha.</p></div>
+ <div class="guide-layout">
+ <div class="guide-steps">
+  <article><span>01</span><div><h3>Rủ đủ bốn người bạn</h3><p>Khám phá xóm, gặp Thiện, Triết và Diên. Dùng E để trò chuyện và tương tác.</p></div></article>
+  <article><span>02</span><div><h3>Trang bị và tích lũy</h3><p>Kiếm tiền, linh cốt, làm nhiệm vụ và mua vật hồi máu trước khi đi săn.</p></div></article>
+  <article><span>03</span><div><h3>20 giờ · bắt đầu săn đêm</h3><p>Dọn quái trong khu vực để kích hoạt các boss tương ứng. Chú ý dấu hiệu báo đòn và lướt đúng lúc.</p></div></article>
+  <article><span>04</span><div><h3>Giữ tiến trình</h3><p>F2 để lưu; bản 0.15.2 tự lưu định kỳ và khi thoát bình thường. Cài bản mới đè lên thư mục cũ để cập nhật.</p></div></article>
+ </div>
+ <aside class="keyboard"><h3>Phím điều khiển</h3><div><kbd>W A S D</kbd><span>Di chuyển</span></div><div><kbd>Shift</kbd><span>Chạy</span></div><div><kbd>E</kbd><span>Tương tác</span></div><div><kbd>F / Chuột</kbd><span>Đánh thường</span></div><div><kbd>Q</kbd><span>Kỹ năng nhân vật</span></div><div><kbd>R</kbd><span>Kỹ năng vũ khí SSR</span></div><div><kbd>Space</kbd><span>Né tránh</span></div><div><kbd>1 – 4</kbd><span>Đổi nhân vật</span></div><div><kbd>B / M / J</kbd><span>Ba lô / Bản đồ / Nhật ký</span></div><div><kbd>F2 / F8</kbd><span>Lưu / Nhạc tùy chỉnh</span></div></aside>
+ </div>
+</section>
+<section class="section release-section" id="download">
+ <div class="download-art"></div>
+ <div class="download-inner">
+  <p class="eyebrow">KHABANANA · PHÁT HÀNH</p><h2>Hành trình bắt đầu từ đây.</h2>
+  <p class="download-info"><span data-label>Lá thư đen · Vua Quạ</span> · <span data-version>0.15.2</span> · <span data-os>Windows 64-bit</span></p>
+  <a class="btn primary download-link" href="#download">Tải bộ cài chính thức <span>↓</span></a>
+  <p class="meta download-meta"><span data-size>198 MB</span><span>Google Drive</span><span>Không cần Godot</span></p>
+  <details class="release-details"><summary>Thông tin phiên bản & cách cập nhật</summary><ul id="release-notes"></ul><p>Thoát game, tải bộ cài mới từ trang này và cài vào đúng vị trí cũ. Giữ nguyên dữ liệu lưu game; sao lưu trước khi cập nhật. Bộ cài hiện không tự động kiểm tra phiên bản.</p><a class="folder-link" href="#download">Xem thư mục tải game →</a></details>
+ </div>
+</section>
+</main>
+<footer><div class="footer-brand"><img src="assets/logo.png" alt="" width="52" height="52"><div><strong>KHABANANA</strong><p>Nhà phát triển độc lập · Bình Minh – Dị Giới</p></div></div><div><p>Thế giới pixel lấy cảm hứng từ miền Tây Việt Nam.</p><p class="small-note">Bối cảnh hư cấu. Hình ảnh và thông tin từ game. Bản Windows sử dụng Godot Engine.</p></div><a href="#top" class="back-top">Lên đầu trang ↑</a></footer>
+<dialog id="detail"><button id="close-detail" class="close" aria-label="Đóng hồ sơ">×</button><div id="detail-content"></div></dialog>
+</body>
+</html>
